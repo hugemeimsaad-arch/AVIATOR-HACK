@@ -1,165 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aviator Pro Hack - VIP Access</title>
-    <style>
-        body {
-            background-color: #050505;
-            color: #00ff41;
-            font-family: 'Courier New', Courier, monospace;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: 100vh;
-            text-align: center;
-        }
-        .container {
-            width: 90%;
-            max-width: 400px;
-            background: #111;
-            border: 2px solid #00ff41;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
-        }
-        h1 { font-size: 24px; text-shadow: 0 0 10px #00ff41; margin-bottom: 10px; }
-        .status { font-size: 12px; color: #aaa; margin-bottom: 20px; border-bottom: 1px dashed #333; padding-bottom: 5px; }
-        input {
-            width: 100%; padding: 10px; margin: 10px 0;
-            background: #000; border: 1px solid #00ff41; color: #fff;
-            font-family: 'Courier New'; text-align: center;
-        }
-        button {
-            width: 100%; padding: 12px;
-            background: #00ff41; color: #000; font-weight: bold;
-            border: none; cursor: pointer; text-transform: uppercase;
-            transition: 0.3s;
-        }
-        button:hover { background: #fff; box-shadow: 0 0 15px #fff; }
-        .hidden { display: none; }
-        .blink { animation: blinker 1s linear infinite; color: red; font-weight: bold; }
-        @keyframes blinker { 50% { opacity: 0; } }
-        .result { font-size: 32px; margin: 15px 0; color: #fff; text-shadow: 0 0 10px #fff; }
-        .log { font-size: 10px; color: #666; margin-top: 5px; height: 20px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aviator VIP Hack - Pro</title>
+<style>
+body {
+background-color: #000;
+color: #00ff41;
+font-family: 'Courier New', Courier, monospace;
+margin: 0;
+padding: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+overflow: hidden;
+}
+.container {
+width: 90%;
+max-width: 400px;
+background: #111;
+border: 2px solid #00ff41;
+padding: 20px;
+border-radius: 10px;
+box-shadow: 0 0 20px rgba(0, 255, 65, 0.3);
+text-align: center;
+position: relative;
+z-index: 10;
+}
+.hidden { display: none !important; }
+h1 { font-size: 22px; text-shadow: 0 0 10px #00ff41; margin-bottom: 15px; }
+input {
+width: 90%; padding: 12px; margin: 10px 0;
+background: #000; border: 1px solid #00ff41; color: #fff;
+font-family: 'Courier New'; text-align: center; font-size: 16px;
+}
+button {
+width: 100%; padding: 14px;
+background: #00ff41; color: #000; font-weight: bold;
+border: none; cursor: pointer; text-transform: uppercase;
+font-size: 14px; transition: 0.3s; margin-top: 10px;
+}
+button:hover { background: #fff; box-shadow: 0 0 15px #fff; }
+button:disabled { background: #444; color: #888; cursor: not-allowed; }
+.status { font-size: 12px; color: #aaa; margin-bottom: 15px; border-bottom: 1px dashed #333; padding-bottom: 5px; }
+.result { font-size: 36px; margin: 15px 0; color: #fff; text-shadow: 0 0 10px #fff; font-weight: bold; }
+.log { font-size: 11px; color: #00ff41; margin-top: 10px; height: 20px; min-height: 20px; }
+.blink { animation: blinker 1s linear infinite; color: red; font-weight: bold; }
+@keyframes blinker { 50% { opacity: 0; } }
+
+/* Floating Popup Styles */
+#floatingHack {
+position: fixed;
+top: 20px;
+right: 20px;
+width: 280px;
+background: rgba(10, 10, 10, 0.95);
+border: 2px solid #00ff41;
+border-radius: 8px;
+box-shadow: 0 5px 25px rgba(0, 0, 0, 0.8);
+padding: 15px;
+color: #fff;
+z-index: 9999;
+display: none;
+backdrop-filter: blur(5px);
+}
+.popup-header { font-size: 14px; color: #00ff41; border-bottom: 1px solid #333; padding-bottom: 5px; margin-bottom: 10px; text-transform: uppercase; font-weight: bold; }
+.popup-row { display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 5px; color: #ccc; }
+.popup-id { font-size: 14px; letter-spacing: 1px; color: #fff; text-align: center; margin-bottom: 10px; }
+</style>
 </head>
 <body>
 
-    <!-- STEP 1: Landing Page -->
-    <div id="step1" class="container">
-        <h1>AVIATOR VIP HACK</h1>
-        <div class="status">System: Ready | Version: 4.0</div>
-        <button onclick="startHack()">CLICK TO START HACK</button>
-        <div id="voiceLog1" class="log"></div>
-    </div>
+<!-- STEP 1: Landing Page -->
+<div id="step1" class="container">
+<h1>AVIATOR VIP HACK</h1>
+<div class="status">System: Ready | Version: 5.0</div>
+<button onclick="startHack()">START HACKING</button>
+<div id="log1" class="log"></div>
+</div>
 
-    <!-- STEP 2: Deposit Page -->
-    <div id="step2" class="container hidden">
-        <h1>AUTOMATED HACK</h1>
-        <div class="status">Connection: Established</div>
-        <p style="color:white; font-size:12px;">Enter Amount to Activate Algorithm</p>
-        <input type="number" id="depositAmt" placeholder="Min 500">
-        <button onclick="checkDeposit()">CONFIRM DEPOSIT</button>
-        <div id="voiceLog2" class="log"></div>
-    </div>
+<!-- STEP 2: Deposit Page -->
+<div id="step2" class="container hidden">
+<h1>UNLOCK HACK</h1>
+<div class="status">Connection: Established</div>
+<p style="color:white; font-size:13px; margin-bottom:15px;">Enter Amount to Activate Algorithm</p>
+<input type="number" id="depositAmt" placeholder="Min 500">
+<button onclick="checkDeposit()">CONFIRM DEPOSIT</button>
+<div id="log2" class="log"></div>
+</div>
 
-    <!-- STEP 3: Hack Interface -->
-    <div id="step3" class="container hidden">
-        <h1>LIVE PREDICTION</h1>
-        <div class="status">
-            Period: <span id="periodId" class="blink">SYNCING...</span><br>
-            Balance: ₹<span id="balDisplay">0</span>
-        </div>
-        <div id="hackResult" class="result">0.00x</div>
-        <button id="predictBtn" onclick="predictNext()">PREDICT NEXT ROUND</button>
-        <div id="voiceLog3" class="log"></div>
-    </div>
+<!-- STEP 3: Floating Hack Popup -->
+<div id="floatingHack">
+<div class="popup-header">Live Prediction Bot</div>
+<div class="popup-row">
+<span>Period ID:</span>
+<span id="periodId" class="blink">SYNCING...</span>
+</div>
+<div class="popup-row">
+<span>Balance:</span>
+<span style="color:#00ff41">₹<span id="balDisplay">0</span></span>
+</div>
+<div id="hackResult" class="result" style="font-size: 28px; margin: 10px 0;">0.00x</div>
+<button id="predictBtn" onclick="predictNext()" style="padding: 10px; font-size: 12px;">PREDICT NEXT</button>
+<div id="log3" class="log" style="font-size: 10px; color: #666;"></div>
+</div>
 
-    <script>
-        const TARGET_URL = "https://www.reddyjet.com/?c=asad";
-        let balance = 0;
+<script>
+const TARGET_URL = "https://www.reddyjet.com/?c=asad";
+let balance = 0;
+let currentPeriod = 0;
 
-        // Voice Function
-        function speak(text) {
-            window.speechSynthesis.cancel();
-            const msg = new SpeechSynthesisUtterance(text);
-            msg.lang = 'en-IN'; 
-            msg.rate = 1;
-            window.speechSynthesis.speak(msg);
-            console.log("SPEAKING:", text);
-        }
+// Voice Function (Hindi)
+function speak(text) {
+window.speechSynthesis.cancel();
+const msg = new SpeechSynthesisUtterance(text);
+msg.lang = 'hi-IN';
+msg.rate = 1.0;
+msg.pitch = 1.0;
+window.speechSynthesis.speak(msg);
+    // Update logs
+const logs = document.querySelectorAll('.log');
+logs.forEach(l => l.innerText = text);
+}
 
-        // Step 1: Start
-        function startHack() {
-            speak("New number se register kariye.");
-            window.open(TARGET_URL, '_blank');
-            setTimeout(() => { 
-                       document.getElementById('step1').classList.add('hidden');
-                document.getElementById('step2').classList.remove('hidden');
-                speak("Registration complete. Minimum 500 ka deposit karlo hack ko activate karne ke liye.");
-            }, 2000);
-        }
+// Step 1: Start
+function startHack() {
+speak("Naya number se register karein.");
+window.open(TARGETURL, 'blank');
+setTimeout(() => {
+document.getElementById('step1').classList.add('hidden');
+document.getElementById('step2').classList.remove('hidden');
+speak("Registration complete. Hack unlock karne ke liye minimum 500 ka deposit karein.");
+}, 2500);
+}
 
-        // Step 2: Deposit Logic
-        function checkDeposit() {
-            const amt = parseInt(document.getElementById('depositAmt').value);
-            if (amt < 500) {
-                speak("Error. Fund low hai. Deposit karlo aur jyada profit ke liye.");
-                return;
-            }
-            balance = amt;
-            document.getElementById('balDisplay').innerText = balance;
-            speak("Deposit confirmed. Jitna jyada deposit utna jyada profit. Hack activate ho gaya.");
-            
-            document.getElementById('step2').classList.add('hidden');
-            document.getElementById('step3').classList.remove('hidden');
-            
-            // Fake Period ID
-            document.getElementById('periodId').innerText = Math.floor(Math.random() * 9000000) + 1000000;
-        }
+// Step 2: Deposit Logic
+function checkDeposit() {
+const amt = parseInt(document.getElementById('depositAmt').value);
+if (!amt || amt < 500) {
+speak("Galti hui hai. Minimum 500 rupaye deposit karein.");
+return;
+}
+balance = amt;
+document.getElementById('balDisplay').innerText = balance;
+speak("Deposit successful. Hack activate ho gaya hai. Ab main popup mein hu.");
 
-        // Step 3: Prediction Logic
-        function predictNext() {
-            if (balance < 100) {
-                speak("Fund low hai deposit karlo.");
-                document.getElementById('hackResult').innerText = "FUND LOW";
-                document.getElementById('hackResult').style.color = "red";
-                return;
-            }
+document.getElementById('step2').classList.add('hidden');
+document.getElementById('floatingHack').style.display = 'block';
 
-            const btn = document.getElementById('predictBtn');
-            btn.disabled = true;
-            btn.innerText = "CONNECTING...";
-            
-            speak("Analyzing server seed...");
+// Start syncing Period ID
+syncPeriodId();
+}
 
-            setTimeout(() => {
-                // Random Win/Loss Logic (70% Win chance for demo)
-                const isWin = Math.random() > 0.3;
-                let result = (Math.random() * (3.5 - 1.1) + 1.1).toFixed(2);
-                
-                if (isWin) {
-                    speak(result + " times. Cash out now!");
-                    document.getElementById('hackResult').innerText = result + "x";
-                    document.getElementById('hackResult').style.color = "#00ff41";
-                } else {
-                    speak("Crashed at 1.05x. Try again.");
-                    document.getElementById('hackResult').innerText = "1.05x";
-                    document.getElementById('hackResult').style.color = "red";
-                }
-                
-                // Update Period for realism
-                document.getElementById('periodId').innerText = Math.floor(Math.random() * 9000000) + 1000000;
-                
-                btn.disabled = false;
-                btn.innerText = "PREDICT NEXT ROUND";
-            }, 2000);
-        }
-    </script>
+// Period ID Sync Logic
+function syncPeriodId() {
+// Simulate fetching ID from the game (Real implementation requires extension or iframe access)
+// Here we generate a realistic looking ID that increments
+currentPeriod = Math.floor(Math.random() * 9000000) + 1000000;
+document.getElementById('periodId').innerText = currentPeriod;
+document.getElementById('periodId').classList.remove('blink');
+
+// Update every 10 seconds to simulate new rounds
+setInterval(() => {
+currentPeriod++;
+document.getElementById('periodId').innerText = currentPeriod;
+}, 10000);
+}
+
+// Step 3: Prediction Logic
+function predictNext() {
+if (balance < 100) {
+speak("Fund low hai. Deposit karlo.");
+document.getElementById('hackResult').innerText = "LOW FUND";
+document.getElementById('hackResult').style.color = "red";
+return;
+}
+
+const btn = document.getElementById('predictBtn');
+btn.disabled = true;
+btn.innerText = "ANALYZING...";
+document.getElementById('hackResult').innerText = "...";
+
+speak("Server seed analyze kar raha hu...");
+
+setTimeout(() => {
+const isWin = Math.random() > 0.3; // 70% Win chance
+let result = (Math.random() * (5.0 - 1.5) + 1.5).toFixed(2);
+
+if (isWin) {
+let color = "#00ff41";
+if(result > 2.0) color = "#ff00ff";
+if(result > 5.0) color = "#ffff00";
+
+speak(result + " times. Cash out abhi karo!");
+document.getElementById('hackResult').innerText = result + "x";
+document.getElementById('hackResult').style.color = color;
+} else {
+speak("Crashed at 1.05x. Try again.");
+document.getElementById('hackResult').innerText = "1.05x";
+document.getElementById('hackResult').style.color = "red";
+}
+
+btn.disabled = false;
+btn.innerText = "PREDICT NEXT";
+}, 2000);
+}
+</script>
 </body>
 </html>
