@@ -3,164 +3,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aviator VIP Hack System</title>
+    <title>Aviator Pro Hack - VIP Access</title>
     <style>
+        /* CSS: Professional Dark Hacker Theme */
         body {
-            background-color: #0f0f0f;
+            background-color: #050505;
             color: #00ff41;
             font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 0;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
+            min-height: 100vh;
+            overflow-x: hidden;
         }
+
         .container {
-            border: 2px solid #00ff41;
-            padding: 20px;
             width: 90%;
-            max-width: 400px;
-            box-shadow: 0 0 15px #00ff41;
+            max-width: 450px;
+            background: #111;
+            border: 2px solid #00ff41;
             border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+            text-align: center;
+            position: relative;
         }
-        h1 { font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px; }
-        .status-box {
-            background: #1a1a1a;
-            padding: 15px;
-            margin: 15px 0;
+
+        h1 {
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            color: #fff;
+            text-shadow: 0 0 10px #00ff41;
+        }
+
+        .status-bar {
+            background: #000;
             border: 1px dashed #00ff41;
+            padding: 10px;
+            margin: 15px 0;
+            font-size: 0.9rem;
+            color: #ccc;
         }
-        .btn {
+
+        .blink { animation: blinker 1.5s linear infinite; color: #ff0000; font-weight: bold; }
+        @keyframes blinker { 50% { opacity: 0; } }
+
+        button {
             background: #00ff41;
             color: #000;
             border: none;
-            padding: 12px 25px;
-            font-size: 1.2rem;
+            padding: 15px 30px;
+            font-size: 1.1rem;
             font-weight: bold;
             cursor: pointer;
             width: 100%;
-            margin-top: 10px;
+            border-radius: 5px;
             text-transform: uppercase;
+            margin-top: 10px;
+            transition: 0.3s;
         }
-        .btn:hover { background: #00cc33; }
+
+        button:hover { background: #00cc33; box-shadow: 0 0 15px #00ff41; }
+        button:disabled { background: #555; cursor: not-allowed; }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px 0;
+            background: #000;
+            border: 1px solid #00ff41;
+            color: #00ff41;
+            font-family: 'Courier New';
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
         .hidden { display: none; }
-        .blink { animation: blinker 1s linear infinite; }
-        @keyframes blinker { 50% { opacity: 0; } }
-        #log { font-size: 0.8rem; margin-top: 10px; color: #ccc; }
+        
+        .result-box {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 20px 0;
+            padding: 10px;
+            border: 2px solid #fff;
+        }
+        .win { color: #00ff41; border-color: #00ff41; text-shadow: 0 0 15px #00ff41; }
+        .loss { color: #ff0000; border-color: #ff0000; text-shadow: 0 0 15px #ff0000; }
+
+        .log {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 5px;
+            height: 40px;
+            overflow: hidden;
+        }
     </style>
 </head>
 <body>
 
-    <!-- STEP 1: Login / Register Phase -->
-    <div id="login-phase" class="container">
+    <!-- STEP 1: Landing / Redirect -->
+    <div id="step-1" class="container">
         <h1>AVIATOR VIP HACK</h1>
-        <p>System v2.0 - Undetected</p>
-        <input type="text" id="username" placeholder="Enter Username" style="width: 80%; padding: 10px; margin-bottom: 10px; background: #000; color: #00ff41; border: 1px solid #00ff41;">
-        <br>
-        <button class="btn" onclick="startHack()">START HACK SYSTEM</button>
-        <p id="login-msg" class="blink" style="margin-top: 15px; font-size: 0.9rem;">Initializing...</p>
+        <p>Version 3.0 - Undetected</p>
+        <div class="status-bar">System Ready...</div>
+        <button onclick="goToRegister()">CLICK TO START HACK</button>
+        <p id="voice-log-1" class="log"></p>
     </div>
 
-    <!-- STEP 2: Deposit Instruction Phase -->
-    <div id="deposit-phase" class="container hidden">
-        <h1>ACTIVATION REQUIRED</h1>
-        <div class="status-box">
-            <p>Connection Established.</p>
-            <p>Unlock Full Algorithm:</p>
-            <h2 style="color: #ff0000;">DEPOSIT ₹500 NOW</h2>
-        </div>
-        <p>Scan QR or Enter Amount to Activate Bot.</p>
-        <input type="number" id="deposit-amount" placeholder="500" style="width: 80%; padding: 10px; background: #000; color: #00ff41; border: 1px solid #00ff41;">
-        <button class="btn" onclick="processDeposit()">CONFIRM DEPOSIT</button>
+    <!-- STEP 2: Deposit Instruction -->
+    <div id="step-2" class="container hidden">
+        <h1>ACTIVATE HACK</h1>
+        <div class="status-bar">Connection Established</div>
+        <p style="color: #fff;">To unlock the algorithm, please deposit funds.</p>
+        <input type="number" id="deposit-amount" placeholder="Enter Amount (Min 500)">
+        <button onclick="processDeposit()">CONFIRM DEPOSIT</button>
+        <p id="voice-log-2" class="log"></p>
     </div>
 
-    <!-- STEP 3: The Hack Interface (Main Logic) -->
-    <div id="hack-interface" class="container hidden">
+    <!-- STEP 3: The Hack Interface -->
+    <div id="step-3" class="container hidden">
         <h1>LIVE PREDICTION</h1>
-        <div class="status-box">
-            <p>Status: <span id="status-text" style="color: #00ff41;">Scanning...</span></p>
-            <h2 id="prediction-display">0.00x</h2>
-            <p id="log">Waiting for signal...</p>
+        <div class="status-bar">
+            <span id="connection-status">CONNECTED TO SERVER</span><br>
+            Period: <span id="period-id" class="blink">SYNCING...</span>
         </div>
-        <div id="plan-indicator" style="margin: 10px 0; font-weight: bold; color: #ffff00;">
-            CURRENT PLAN: 2.5x
-        </div>
-        <button id="action-btn" class="btn" onclick="simulateRound()">NEXT ROUND</button>
+
+        <div id="result-display" class="result-box">0.00x</div>
+        <div id="profit-msg" style="margin-bottom: 15px; font-weight: bold;"></div>
+
+        <button id="hack-btn" onclick="runHack()">PREDICT NEXT ROUND</button>
+        
+        <div id="log-area" class="log">Waiting for user input...</div>
     </div>
 
     <script>
-        // Simple Logic to mimic the requested workflow
-        function startHack() {
-            const user = document.getElementById('username').value;
-            if(user.length < 3) { alert("Invalid User!"); return; }
-            
-            // Voiceover Simulation (Browser Speech API)
-            speak("System Activated. Please register and deposit 500 rupees.");
-            
-            document.getElementById('login-phase').classList.add('hidden');
-            document.getElementById('deposit-phase').classList.remove('hidden');
-        }function processDeposit() {
-            const amount = document.getElementById('deposit-amount').value;
-            if(amount < 500) { alert("Minimum deposit is 500!"); return; }
-
-            speak("Deposit confirmed. Activating VIP Algorithm.");
-            document.getElementById('deposit-phase').classList.add('hidden');
-            document.getElementById('hack-interface').classList.remove('hidden');
-
-            // Start the auto-loop logic
-            setTimeout(() => {
-                document.getElementById('status-text').innerText = "CONNECTED TO SERVER";
-                document.getElementById('status-text').style.color = "#00ff41";
-            }, 1000);
-        }
-
-        function simulateRound() {
-            const btn = document.getElementById('action-btn');
-            const display = document.getElementById('prediction-display');
-            const log = document.getElementById('log');
-            
-            btn.disabled = true;
-            btn.innerText = "ANALYZING...";
-            log.innerText = "Reading server seed...";
-
-            // Simulate delay for "Hacking" effect
-            setTimeout(() => {
-                // Simple Algorithm: Random win/loss based on your logic request
-                // 70% Win chance for demo, 30% Loss
-                const isWin = Math.random() > 0.3; 
-                let multiplier = 0;
-
-                if (isWin) {
-                    // Win Logic: 2.0x to 10.0x
-                    multiplier = (Math.random() * 8 + 2).toFixed(2);
-                    display.style.color = "#00ff41";
-                    log.innerText = WIN DETECTED! Target reached at ${multiplier}x;
-                    speak("Win! Multiplier is " + multiplier);
-                } else {
-                    // Loss Logic: 1.0x to 1.99x
-                    multiplier = (Math.random() * 0.9 + 1).toFixed(2);
-                    display.style.color = "#ff0000";
-                    log.innerText = LOSS! Crashed at ${multiplier}x. Resetting Plan.;
-                    speak("Loss. Crashed at " + multiplier + ". Next target 2x.");
-                    // Auto-adjust plan logic
-                    document.getElementById('plan-indicator').innerText = "CURRENT PLAN: 2.0x";
-                }
-
-                display.innerText = multiplier + "x";
-                btn.disabled = false;
-                btn.innerText = "NEXT ROUND";
-            }, 2000); // 2 second fake delay
-        }
-
-        // Text to Speech Function
+        // --- CONFIGURATION ---
+        const TARGET_URL = "https://www.reddyjet.com/?c=asad";
+        let isHacked = false;
+        let currentBalance = 0;
+        
+        // --- VOICE FUNCTION ---
         function speak(text) {
+            // Cancel previous speech to avoid overlap
+            window.speechSynthesis.cancel();
+            
             const utterance = new SpeechSynthesisUtterance(text);
-            utterance.rate = 1;
-            utterance.pitch = 0.8; // Deep voice for "Hacker" vibe
+            utterance.lang = 'en-IN'; // Indian English accent
+            utterance.rate = 1.1;
+            utterance.pitch = 0.9;
+            
+            // Update logs
+            const logEl = document.querySelector(#voice-log-${document.querySelector('.container:not(.hidden)').id.replace('step-', '')});
+            if(logEl) logEl.innerText = 🔊: ${text};
+            
             window.speechSynthesis.speak(utterance);
         }
-    </script>
-</body>
-</html>
+
+        // --- STEP 1: Redirect ---
+        function goToRegister() {
+            speak("Welcome to VIP Hack. Please register on a new number.");
+            // Open in new tab
+            window.open(TARGET_URL, '_blank');
+            
+            // Wait 3 seconds then show next step
+            setTimeout(() => {
+                document.getElementById('step-1').classList.add('hidden');
+                document.getElementById('step-2').classList.remove('hidden');
+                speak("Registration complete. Minimum 500 deposit required to activate hack.");
+            }, 3000);
+        }
+
+        // --- STEP 2: Deposit ---
+        function processDeposit() {
+            const amount = parseInt(document.getElementById('deposit-amount').value);
+            
+            if (!amount || amount < 500) {
+                speak("Error. Minimum deposit is 500 rupees.");
+                return;
+            }
+
+            currentBalance = amount;
+            speak(Deposit of ${amount} rupees confirmed. More deposit, more profit. Activating Hack now...);
+            
+            document.getElementById('step-2').classList.add('hidden');
+            document.getElementById('step-3').classList.remove('hidden');
+            
+            isHacked = true;
+            updatePeriod();
+        }
+
+        // --- STEP 3: The Hack Logic ---
+        function updatePeriod() {
+            // Simulate a real Period ID (e.g., 8493021)
+            const period = Math.floor(Math.random() * 9000000) + 1000000;
+            document.getElementById('period-id').innerText = period;
+        }
+
+        function runHack() {
+            if (!isHacked) return;
+
+            const btn = document.getElementById('hack-btn');
+            const display = document.getElementById('result-display');
+            const log = document.getElementById('log-area');
+            const profitMsg = document.getElementById('profit-msg');
+
+            btn.disabled = true;
+            btn.innerText = "ANALYZING SERVER...";
+            display.className = "result-box";
+            display.innerText = "CALCULATING...";
+            log.innerText = "Connecting to Aviator API...";
+            speak("Analyzing server seed and next round data...");
+
+            // Simulate network delay (2 seconds)
+            setTimeout(() => {
+                // Check Balance Logic
+                       if (currentBalance < 100) {
+                    speak("Fund low! Please deposit more for higher profit.");
+                    profitMsg.innerHTML = "⚠️ FUND LOW: DEPOSIT NOW";
+                    btn.disabled = false;
+                    btn.innerText = "DEPOSIT TO CONTINUE";
+                    btn.onclick = () => {
+                        // Simple loop back to deposit logic or alert
+                        alert("Please refresh and add more funds.");
+                    };
+                    return;
+                }
+
+                // HACK ALGORITHM: 70% Win, 30% Loss
+                const isWin = Math.random() > 0.3;
+                let multiplier =
